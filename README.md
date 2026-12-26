@@ -1,4 +1,4 @@
-# 🎓 StudyMate – AI-Powered Student Learning Assistant ( Study Material Analysis & Exam Preparation Platform )
+# 🎓 StudyMate – AI-Powered Student Learning Assistant | Study Material Analysis & Exam Preparation Platform
 
 StudyMate is an AI-powered learning assistant designed to help students understand study materials, generate quizzes, identify weak areas, and organize their exam preparation.
 
